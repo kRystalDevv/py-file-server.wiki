@@ -1,5 +1,3 @@
-# Running the Server
-
 This page explains the main ways to start and operate py-file-server.
 
 ## Main entrypoints

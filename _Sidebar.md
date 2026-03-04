@@ -10,6 +10,4 @@
 - [Performance and Limits](Performance-and-Limits)
 
 ### Help
-***
-
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)> 

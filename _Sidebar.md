@@ -1,25 +1,13 @@
-## py-file-server Wiki
+## 63xky File Server's Wiki
 
-### Getting Started
+Getting started
 - [Home](Home)
-- [Installation](Installation)
-- [Quick Start](Quick-Start)
-- [Running the Server](Running-the-Server)
+- [Setup and Quick Start](Setup-and-Quick-Start)
+
+Using the app
+- [Usage Guide](Usage-Guide)
 - [Configuration](Configuration)
-- [Modes and Usage](Modes-and-Usage)
+- [Performance and Limits](Performance-and-Limits)
 
-### Operations
-- [Downloads and Performance](Downloads-and-Performance)
-- [Monitoring and Logs](Monitoring-and-Logs)
-- [Security Basics](Security-Basics)
-- [Updating and Releases](Updating-and-Releases)
-
-### Help
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
-
-### Developer Docs
-- [Architecture Overview](Architecture-Overview)
-- [Project Structure](Project-Structure)
-- [CLI Reference](CLI-Reference)
-- [Testing](Testing)
+Help
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
